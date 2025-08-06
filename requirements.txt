@@ -1,0 +1,5 @@
+RPi.GPIO==0.7.1
+opencv-python==4.8.1.78
+torch
+torchvision
+pandas
